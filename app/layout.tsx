@@ -1,6 +1,8 @@
 import type { Metadata } from "next";
 import { Geist, Geist_Mono } from "next/font/google";
 
+import { AppProvider } from "@/context/AppContext";
+
 import Sidebar from "@/components/sidebar";
 import PlayerBar from "@/components/playerBar";
 
@@ -31,15 +33,17 @@ export default function RootLayout({
       <body
         className={`${geistSans.variable} ${geistMono.variable} antialiased`}
       >
-        <main>
-          <nav className="sidebar">
-            <Sidebar />
-          </nav>
-          <section className="main-section">
-            {children}
-            <PlayerBar />
-          </section>
-        </main>
+        <AppProvider>
+          <main>
+            <nav className="sidebar">
+              <Sidebar />
+            </nav>
+            <section className="main-section">
+              {children}
+              <PlayerBar />
+            </section>
+          </main>
+        </AppProvider>
       </body>
     </html>
   );

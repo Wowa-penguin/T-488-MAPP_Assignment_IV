@@ -1,10 +1,13 @@
 "use client";
 
 import { useEffect, useState } from "react";
-import Image from "next/image";
 
+import AlbumCard from "../albumCard";
+import Loading from "../loading";
 import SongEndpoint from "@/api/songEndpoint";
 import { Song, SongObject } from "@/types/song";
+
+import "./songList.css";
 
 interface SongListProps {
   query: string;
@@ -29,26 +32,24 @@ const SongList = ({ query }: SongListProps) => {
   }, [query]);
 
   return (
-    <div>
+    <>
       {loading ? (
-        <p>Loding</p>
+        <Loading />
       ) : (
-        <>
+        <div className="song-list-parent">
           {songList &&
             songList.map((song) => (
-              <div key={song.trackId}>
-                <p>{song.artistName}</p>
-                <Image
-                  src={song.artworkUrl100}
-                  alt="Idk"
-                  width={100}
-                  height={100}
-                />
-              </div>
+              <AlbumCard
+                key={song.trackId}
+                songId={song.trackId}
+                trackName={song.trackName}
+                artistName={song.artistName}
+                albumImg={song.artworkUrl100}
+              />
             ))}
-        </>
+        </div>
       )}
-    </div>
+    </>
   );
 };
 

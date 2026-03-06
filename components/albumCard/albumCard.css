@@ -1,0 +1,15 @@
+.album-card-parent {
+  display: grid;
+  grid-template-columns: 100px 250px 50px;
+  gap: 10px;
+  background-color: #08132b;
+  border-radius: 20px;
+  padding: 10px;
+}
+.album-card-parent .track-artist-names {
+  align-self: center;
+}
+.album-card-parent .play-song {
+  justify-self: center;
+  align-self: center;
+}

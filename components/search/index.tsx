@@ -13,7 +13,7 @@ const Search = () => {
   const handleOnKeyDown = (event: React.KeyboardEvent<HTMLInputElement>) => {
     if (event.key === "Enter" && input) {
       if (input.length > 0) setLoadSongs(true);
-    }
+    } else setLoadSongs(false);
   };
 
   return (
