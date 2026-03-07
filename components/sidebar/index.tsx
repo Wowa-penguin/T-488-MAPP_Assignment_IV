@@ -25,7 +25,7 @@ const Sidebar = () => {
     <div className="sidebar-perent">
       {pathsNames.map((path) => (
         <Link key={path.name} href={path.path}>
-          <p>{path.name}</p>
+          {path.name}
         </Link>
       ))}
     </div>

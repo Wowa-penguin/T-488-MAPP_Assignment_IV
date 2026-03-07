@@ -1,10 +1,26 @@
 .sidebar-perent {
-  width: 150px;
-  border: solid 2px blue;
+  background-color: #2b2e36;
+  border-radius: 25px;
+  display: flex;
+
+  padding: 5px;
+  border: solid 2px #40444e;
+
+  a {
+    margin-left: 15px;
+  }
 }
 
-section {
-  .main-section {
-    white-space: nowrap;
+@media only screen and (min-width: 1025px) {
+  .sidebar-perent {
+    flex-direction: column;
+    width: 150px;
+  }
+}
+
+@media only screen and (max-width: 767px) {
+  .sidebar-perent {
+    flex-direction: row;
+    width: 100%;
   }
 }

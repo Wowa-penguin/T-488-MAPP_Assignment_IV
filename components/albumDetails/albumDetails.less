@@ -1,7 +1,5 @@
 .album-details-parent {
   display: grid;
-  margin: 25px;
-  grid-template-columns: 200px 1fr;
   grid-template-rows: 200px 1fr;
   justify-content: center;
   .album-info {
@@ -16,7 +14,27 @@
   .album-cards {
     grid-column: span 2;
     display: grid;
-    grid-template-columns: repeat(2, 450px);
     gap: 10px;
+  }
+}
+
+@media only screen and (min-width: 1025px) {
+  .album-details-parent {
+    margin: 25px;
+    grid-template-columns: 200px 1fr;
+    .album-cards {
+      grid-template-columns: repeat(2, 450px);
+    }
+  }
+}
+@media only screen and (max-width: 767px) {
+  .album-details-parent {
+    margin: 5px;
+    grid-template-columns: 150px 1fr;
+    gap: 5px;
+    .album-cards {
+      grid-template-columns: 400px;
+      justify-self: center;
+    }
   }
 }
