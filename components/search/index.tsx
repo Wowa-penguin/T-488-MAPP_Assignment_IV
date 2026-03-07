@@ -7,7 +7,7 @@ import "./search.css";
 import SongList from "../songList";
 
 const Search = () => {
-  const [input, setInput] = useState<string>();
+  const [input, setInput] = useState<string>("");
   const [loadSongs, setLoadSongs] = useState<boolean>(false);
 
   const handleOnKeyDown = (event: React.KeyboardEvent<HTMLInputElement>) => {

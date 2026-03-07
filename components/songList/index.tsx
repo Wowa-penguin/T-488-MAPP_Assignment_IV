@@ -41,6 +41,7 @@ const SongList = ({ query }: SongListProps) => {
             songList.map((song) => (
               <AlbumCard
                 key={song.trackId}
+                collectionId={song.collectionId}
                 songId={song.trackId}
                 trackName={song.trackName}
                 artistName={song.artistName}

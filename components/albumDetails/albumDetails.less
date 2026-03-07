@@ -1,0 +1,22 @@
+.album-details-parent {
+  display: grid;
+  margin: 25px;
+  grid-template-columns: 200px 1fr;
+  grid-template-rows: 200px 1fr;
+  justify-content: center;
+  .album-info {
+    h1 {
+      font-weight: bold;
+      font-size: 30px;
+    }
+    h2 {
+      font-size: 20px;
+    }
+  }
+  .album-cards {
+    grid-column: span 2;
+    display: grid;
+    grid-template-columns: repeat(2, 450px);
+    gap: 10px;
+  }
+}

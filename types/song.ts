@@ -3,6 +3,27 @@ export interface SongObject {
   results: Song[];
 }
 
+export interface Collextion {
+  wrapperType: string;
+  collectionType: string;
+  artistId: number;
+  collectionId: number;
+  artistName: string;
+  collectionName: string;
+  collectionCensoredName: string;
+  collectionViewUrl: string;
+  artworkUrl60: string;
+  artworkUrl100: string;
+  collectionPrice: number;
+  collectionExplicitness: string;
+  trackCount: number;
+  copyright: string;
+  country: string;
+  currency: string;
+  releaseDate: Date;
+  primaryGenreName: string;
+}
+
 export interface Song {
   wrapperType: string;
   kind: string;
